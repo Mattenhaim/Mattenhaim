@@ -7,7 +7,12 @@
 </p>
 
 <p align="center">
-  I’m <strong>9k1ls</strong>. I contribute to n8n and Dify, repair audio and build browser games. &nbsp; <a href="README.md">中文</a>
+  Hi, I’m <strong>9k1ls</strong>. &nbsp; <a href="README.md">中文</a>
+</p>
+
+<p align="center">
+  AI has helped me a lot. I got into open source because I wanted to give something back.<br />
+  If one of my patches saves you an afternoon of debugging, that’s worth it to me.
 </p>
 
 ### Selected merged PRs

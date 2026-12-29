@@ -7,7 +7,12 @@
 </p>
 
 <p align="center">
-  你好，我是 <strong>9k1ls</strong>。我给 n8n 和 Dify 写补丁，也在浏览器里修录音、织布、造岛。 &nbsp; <a href="README.en.md">English</a>
+  你好，我是 <strong>9k1ls</strong>。 &nbsp; <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  我最初参与开源，是因为不想只做 AI 时代的受益者，也想努力做个贡献者。<br />
+  要是我修的一个 bug 能让你少折腾一下午，那就挺值的。
 </p>
 
 ### 精选贡献 · Merged PRs
