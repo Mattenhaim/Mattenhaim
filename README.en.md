@@ -11,8 +11,7 @@
 </p>
 
 <p align="center">
-  AI has helped me a lot. I got into open source because I wanted to give something back.<br />
-  If one of my patches saves you an afternoon of debugging, that’s worth it to me.
+  <strong>I’ve benefited from AI, and I’m working to give back through open source.</strong>
 </p>
 
 ### Selected merged PRs
